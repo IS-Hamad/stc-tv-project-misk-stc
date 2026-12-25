@@ -1,0 +1,17 @@
+{
+  "observed_days": 86,
+  "start": "2018-01-01",
+  "end": "2018-04-30",
+  "note": "Weekend days absent from source (86 of 120 calendar days)",
+  "mean_hours": 780.8,
+  "monthly_mean": {
+    "1": 866.6,
+    "2": 823.5,
+    "3": 754.6,
+    "4": 673.7
+  },
+  "backtest14_mape_pct": 8.08,
+  "naive_mape_pct": 12.59,
+  "forecast_next60_mean": 574.0,
+  "trend_hours_per_day": -2.28
+}

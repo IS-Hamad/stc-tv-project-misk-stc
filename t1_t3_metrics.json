@@ -1,0 +1,34 @@
+{
+  "rows": 1048575,
+  "users": 11578,
+  "programs": 8270,
+  "hd_share_by_class": {
+    "MOVIE": 67.9,
+    "SERIES/EPISODES": 13.1
+  },
+  "top_programs": {
+    "The Boss Baby ": 2889.0,
+    "24     :00 PM - :00 PM ": 2389.1,
+    "24     :00 AM - :00 AM ": 2339.5,
+    "The Expendables  ": 1961.2,
+    "Caramel  (T)    Chapter ": 1830.8,
+    "Jane the Virgin     Chapter  ": 1736.4,
+    "Pingu    ": 1582.9,
+    "Moana ": 1540.5,
+    "Trolls ": 1512.6,
+    "Bean ": 1424.0
+  },
+  "moana_users": 2173,
+  "moana_recommendations": {
+    "Trolls ": 1361,
+    "The Boss Baby ": 1151,
+    "The Mermaid Princess ": 1051,
+    "Surf's Up : WaveMania ": 989,
+    "The Jetsons & WWE: Robo-WrestleMania! ": 821,
+    "Collateral Beauty ": 728,
+    "Rings ": 715,
+    "The Birth of a Nation ": 578,
+    "Baywatch ": 565,
+    "Assassin's Creed ": 562
+  }
+}
