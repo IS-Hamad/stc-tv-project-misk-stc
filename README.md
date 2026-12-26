@@ -13,3 +13,5 @@ For 2,173 Moana watchers, top co-watched titles: Trolls (1,361 users), The Boss 
 
 ## Files
 Original task notebooks T1–T3, `analyze_t1_t3.py`, `forecast_watch_time.py`, metrics JSONs, 60-day forecast CSV. Raw T1 dataset (1.05M rows) not included due to size; T2 dataset included.
+
+The analysis was done in Google Colab (the notebooks are Jupyter format run on Colab).
